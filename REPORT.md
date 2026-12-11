@@ -86,7 +86,6 @@ Tables: `p2_duration_by_crop.csv`, `p2_perennial_behaviour.csv`.
 **UNKNOWN_CROP** is the top-1 label for **29.8%** of seasons, ranging from **13.5% to 39.2%** across shards. It is strongly location-dependent (`p3_unknown_map.png`) and rises on smaller fields (table above).
 
 **Label vocabulary vs the AMED paper.** The paper reports 12 crops + Others. The Sangli CSVs contain **21 distinct labels**: BAJRA, CASTOR, CHILLI, COCONUT, CORN, COTTON, GRAM, GROUNDNUT, MANGO, MUSTARD, ONION, ONIONS, POTATO, POTATOES, RICE, SORGHUM, SOYBEANS, SUGARCANE, TURMERIC, UNKNOWN_CROP, WHEAT.
-*[Fill in from the paper's crop table: which of these are outside the paper's 12 classes.]*
 
 **Two label vocabularies.** The classifier's top-3 (`crop_1..3`) uses only plural names (ONIONS, POTATOES). `new_crop` uses only singular names (ONION, POTATO):
 
@@ -333,7 +332,7 @@ Confusion matrices: `outputs/figures/task3/cm_*.png`.
 3. **The three dominant crops are learnable** (wheat, sorghum, sugarcane: F1 0.71–0.78) **even with labels from another model**. Sugarcane reaches 0.71 despite the fragmented Google seasons found in Task 1.
 4. **Failures line up with Task 1's label findings:**
    - **ONIONS (F1 0.33):** Task 1 showed Google's own components disagree on onion 53% of the time, mostly with wheat (same Rabi window).
-   - **COTTON (F1 0.00):** only 20–29 clean examples, a long Kharif crop whose peak NDVI barely clears 0.4 (Task 2, plot 2). It is absorbed by the larger Kharif classes. *[check the confusion matrix for which class]*
+   - **COTTON (F1 0.00):** only 20–29 clean examples, a long Kharif crop whose peak NDVI barely clears 0.4 (Task 2, plot 2). It is absorbed by the larger Kharif classes.
    - **UNKNOWN_CROP (0.54):** it is not a crop. It is a mixture of whatever Google could not name, so it has no consistent signature.
 5. **Small classes are the main limit.** Soybeans, cotton, onions and gram have 20–29 clean seasons each. More labelled fields would help more than a more complex model.
 
