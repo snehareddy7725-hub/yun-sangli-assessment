@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+   SUGARCANE       0.68      0.73      0.70       219
+     SORGHUM       0.70      0.77      0.73       144
+        CORN       0.50      0.45      0.47        49
+       WHEAT       0.77      0.78      0.78        73
+      COTTON       0.00      0.00      0.00        20
+      ONIONS       0.40      0.29      0.33        28
+        GRAM       0.55      0.38      0.45        29
+    SOYBEANS       0.44      0.70      0.54        20
+    TURMERIC       0.74      0.50      0.60        28
+UNKNOWN_CROP       0.54      0.54      0.54       126
+
+    accuracy                           0.63       736
+   macro avg       0.53      0.51      0.51       736
+weighted avg       0.62      0.63      0.62       736

@@ -1,0 +1,16 @@
+cat > .gitignore <<'EOF'
+# environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# raw candidate pack (provided by Yun; place it in data/ as described in README)
+data/sangli_shards_000_009/
+data/blind_test_fields.geojson
+data/sample_submission.csv
+
+# rebuildable caches
+data/cache/
+EOF

@@ -1,0 +1,25 @@
+{
+  "forbidden_features_checked": [
+    "lat",
+    "lon",
+    "field_id",
+    "id",
+    "area_ha",
+    "shard",
+    "tier",
+    "tier_real",
+    "boundary_conf",
+    "size_class"
+  ],
+  "causal_check_seasons": 25,
+  "causal_check": "passed",
+  "split": "GroupKFold by shard (5 folds)",
+  "fields_in_multiple_shards": 0,
+  "blind_stage1_methods": {
+    "amed_0.4": 297
+  },
+  "blind_models": {
+    "in60": "S2+S1",
+    "full": "S2+S1"
+  }
+}

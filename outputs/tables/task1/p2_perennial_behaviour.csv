@@ -1,0 +1,4 @@
+,n_seasons,median_duration_d,pct_gt_365d,pct_lt_240d,pct_same_crop_restart_within_60d
+SUGARCANE,347780.0,120.0,1.75,89.39,22.16
+MANGO,19474.0,173.0,4.17,66.48,15.4
+COCONUT,14365.0,175.0,1.78,78.94,3.03

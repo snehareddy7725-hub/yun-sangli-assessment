@@ -1,0 +1,106 @@
+{
+  "integrity": {
+    "field_rows": 122029,
+    "unique_field_ids": 122029,
+    "season_rows": 820044,
+    "duplicate_season_rows": 0,
+    "seasons_without_field": 0,
+    "fields_without_seasons": 0,
+    "fields_in_multiple_shards": 0
+  },
+  "p1_invalid_geometries": 0,
+  "p1_n_polygons": 122029,
+  "p1_type_counts": {
+    "field": 122029
+  },
+  "p1_median_area_ha": 0.2018,
+  "p1_pct_lt_015ha": 36.38,
+  "p1_median_compactness": 0.686,
+  "p1_area_ha_vs_calc_median_abs_pct_diff": 0.4,
+  "p1_pct_empty_b10": 9.35,
+  "p1_pct_collapse_b10": 28.91,
+  "p1_pct_collapse_b10_among_small": 69.47,
+  "p1_pct_empty_b5": 0.0,
+  "p1_pct_collapse_b5": 0.88,
+  "p1_pct_collapse_b5_among_small": 2.43,
+  "p1_fallback_tier_pct": {
+    "buffer_10m": 71.09,
+    "buffer_5m": 28.03,
+    "no_buffer": 0.88
+  },
+  "p2_date_range": [
+    "2020-09-28",
+    "2026-12-01"
+  ],
+  "p2_pct_right_censored": 9.11,
+  "p2_pct_left_censored": 0.36,
+  "p2_seasons_per_field_median": 7.0,
+  "p2_pct_negative_duration": 0.0,
+  "p2_pct_overlapping": 0.0,
+  "p2_pct_gap_lt_merge": 10.98,
+  "p2_median_gap_d": 130.0,
+  "p2_perennial": {
+    "SUGARCANE": {
+      "n_seasons": 347780,
+      "median_duration_d": 120.0,
+      "pct_gt_365d": 1.75,
+      "pct_lt_240d": 89.39,
+      "pct_same_crop_restart_within_60d": 22.16
+    },
+    "MANGO": {
+      "n_seasons": 19474,
+      "median_duration_d": 173.0,
+      "pct_gt_365d": 4.17,
+      "pct_lt_240d": 66.48,
+      "pct_same_crop_restart_within_60d": 15.4
+    },
+    "COCONUT": {
+      "n_seasons": 14365,
+      "median_duration_d": 175.0,
+      "pct_gt_365d": 1.78,
+      "pct_lt_240d": 78.94,
+      "pct_same_crop_restart_within_60d": 3.03
+    }
+  },
+  "p3_median_conf_1": 0.607,
+  "p3_pct_conf_lt_low": 35.23,
+  "p3_pct_margin_lt_low": 16.16,
+  "p3_pct_unknown": 29.8,
+  "p3_unknown_by_shard_range": [
+    13.5,
+    39.18
+  ],
+  "p3_unknown_by_size_bin": {
+    "<0.05": 39.62,
+    "0.05\u20130.15": 34.02,
+    "0.15\u20130.5": 27.39,
+    "0.5\u20131": 25.76,
+    "1\u20132": 27.79,
+    ">2": 41.36
+  },
+  "p3_n_distinct_labels": 21,
+  "p3_labels": [
+    "BAJRA",
+    "CASTOR",
+    "CHILLI",
+    "COCONUT",
+    "CORN",
+    "COTTON",
+    "GRAM",
+    "GROUNDNUT",
+    "MANGO",
+    "MUSTARD",
+    "ONION",
+    "ONIONS",
+    "POTATO",
+    "POTATOES",
+    "RICE",
+    "SORGHUM",
+    "SOYBEANS",
+    "SUGARCANE",
+    "TURMERIC",
+    "UNKNOWN_CROP",
+    "WHEAT"
+  ],
+  "p3_pct_rows_with_new_crop": 20.2
+}
