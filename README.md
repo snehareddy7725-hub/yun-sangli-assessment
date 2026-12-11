@@ -86,6 +86,7 @@ outputs/
 ├── tables/task1/     # p1_*, p2_*, p3_* CSVs
 ├── tables/task2/     # benchmark_metrics, season_matches, sensitivity_min_season_length, …
 ├── tables/task3/     # ablation_metrics, per_class_metrics, training_seasons, leakage_audit.json, …
+├── features/         # cached feature tables (training per ablation model + blind), Parquet
 └── blind_predictions.csv
 ```
 

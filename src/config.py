@@ -97,3 +97,4 @@ FORBIDDEN_FEATURES = ["lat", "lon", "field_id", "id", "area_ha", "shard", "tier"
                       "boundary_conf", "size_class"]
 FIG_DIR_T3 = OUT_DIR / "figures" / "task3"
 TAB_DIR_T3 = OUT_DIR / "tables" / "task3"
+FEAT_DIR = OUT_DIR / "features"     # cached feature tables (Task 3)

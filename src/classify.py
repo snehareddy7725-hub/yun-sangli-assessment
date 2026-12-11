@@ -164,6 +164,14 @@ def build_matrix(samples, s2d, s1d, mode, sensors):
     return X
 
 
+def save_features(X, meta, name):
+    """Cached feature table: identifiers/labels kept beside (not inside) the model features."""
+    keep = [c for c in ["field_id", "shard", "t_start", "t_end", "season_type", "crop", "conf_1"] if c in meta]
+    C.FEAT_DIR.mkdir(parents=True, exist_ok=True)
+    pd.concat([meta[keep].reset_index(drop=True), X.reset_index(drop=True)], axis=1).to_parquet(
+        C.FEAT_DIR / f"{name}.parquet", index=False)
+
+
 # ======================================================================= model + CV
 def make_model():
     return HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, max_leaf_nodes=31,
@@ -302,6 +310,7 @@ def main():
             name = f"{mode}_{'+'.join(sensors)}"
             X = build_matrix(data, s2d, s1d, mode, sensors)
             y, groups = data["crop"], data["shard"]
+            save_features(X, data, f"features_{name}")
             oof, conf = spatial_cv(X, y, groups)
             for st in ("all", "Kharif", "Rabi"):
                 m = data["season_type"] == st if st != "all" else np.ones(len(data), bool)
@@ -341,6 +350,7 @@ def main():
             Xtr = build_matrix(data, s2d, s1d, mode, sensors)
             model = make_model().fit(Xtr, data["crop"])
             Xb = build_matrix(bs, b2d, b1d, mode, sensors).reindex(columns=Xtr.columns)
+            save_features(Xb, bs, f"features_blind_{mode}_{'+'.join(sensors)}")
             proba = model.predict_proba(Xb)
             out[f"pred_crop_{col}"] = model.classes_[proba.argmax(1)]
             out[f"conf_{col}"] = proba.max(1).round(3)
